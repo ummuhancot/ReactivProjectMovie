@@ -6,8 +6,8 @@ services:
     container_name: movie-postgres
     environment:
       POSTGRES_DB: MovieAppDB
-      POSTGRES_USER: ummuhancot
-      POSTGRES_PASSWORD: 12345
+      POSTGRES_USER: moviereaktiv
+      POSTGRES_PASSWORD: moviereaktiv
     ports:
       - "5432:5432"
     volumes:
